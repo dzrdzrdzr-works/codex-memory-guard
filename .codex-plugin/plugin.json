@@ -1,0 +1,42 @@
+{
+  "name": "codex-memory-guard",
+  "version": "2.0.0",
+  "description": "Inspect Codex Desktop memory, preview duplicate tool processes and share aggregate diagnostics. Includes an optional local watchdog and stdio multiplexer.",
+  "author": {
+    "name": "Codex Memory Guard contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "memory",
+    "mcp",
+    "reaper",
+    "multiplexer",
+    "performance",
+    "diagnostics",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Memory Guard",
+    "shortDescription": "Inspect Codex memory usage",
+    "longDescription": "Measure the memory used by Codex and its local tools. Preview older duplicate processes, share aggregate counts, or explicitly apply cleanup after checking active sessions.",
+    "developerName": "Codex Memory Guard contributors",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "logo": "./assets/icon.svg",
+    "brandColor": "#10A37F",
+    "defaultPrompt": [
+      "Audit Codex memory and preview duplicate tool processes.",
+      "Prepare an aggregate memory report I can share.",
+      "Inspect my local tool launchers for unnecessary wrappers."
+    ],
+    "screenshots": []
+  },
+  "repository": "https://github.com/dzrdzrdzr/codex-memory-guard"
+}
